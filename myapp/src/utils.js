@@ -4,4 +4,4 @@ export const notify =(message,type)=>{
     toast[type](message);
 }
 
-export const API_URL ="http://localhost:6060";
+export const API_URL ="https://merentodoapi.vercel.app";
